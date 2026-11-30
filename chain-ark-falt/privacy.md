@@ -1,6 +1,6 @@
 # Chain Ark FALT — Política de privacidad / Privacy Policy
 
-Última actualización / Last updated: 12 de octubre de 2026 / October 12, 2026
+Última actualización / Last updated: 17 de noviembre de 2026 / November 17, 2026
 
 Contacto / Contact: fabian.fec@gmail.com
 
@@ -8,15 +8,15 @@ Contacto / Contact: fabian.fec@gmail.com
 
 ## Español
 
-**Chain Ark FALT** es un juego de rompecabezas para todas las edades. Se puede jugar sin conexión; solo usa internet para mostrar videos opcionales con premio y para comprobar la fecha del premio diario.
+**Chain Ark FALT** es un juego de rompecabezas para todas las edades. Se puede jugar sin conexión; solo usa internet para mostrar anuncios (videos opcionales con premio e intersticiales entre niveles), comprobar la fecha del premio diario y, si hay conexión, comprobar si hay una versión nueva de la app.
 
 ### Datos que recopilamos
 Nosotros no recopilamos, vendemos ni compartimos datos personales. El juego no requiere cuentas ni registro y no incluye analíticas propias. No pide tu nombre, correo, ubicación, contactos, fotos, cámara ni micrófono.
 
-Para dar el premio diario, al terminar un nivel el juego consulta la fecha actual a un servidor de Google (`www.google.com`). Esa consulta no envía nada sobre ti ni sobre tu progreso.
+Para dar el premio diario, al terminar un nivel el juego consulta la fecha actual a un servidor de Google (`www.google.com`). Esa consulta no envía nada sobre ti ni sobre tu progreso. Si hay internet, el juego también puede consultar un archivo público de versión para sugerirte actualizar; no envía tu progreso.
 
 ### Anuncios (Google AdMob)
-El juego muestra **videos opcionales con premio** de Google AdMob: solo se reproducen cuando eliges ver uno (para seguir jugando con movimientos extra al perder, o para empezar una partida con un poder extra). Nunca se muestran anuncios sin que los pidas.
+El juego muestra anuncios de Google AdMob: **videos opcionales con premio** (cuando eliges ver uno para seguir jugando con movimientos extra al perder, ganar el poder de una zona nueva o un poder extra) y un **intersticial breve cada 7 niveles completados**. Cada oferta lleva la etiqueta **Anuncio** y se muestra aparte del juego; las ofertas con premio se pueden omitir, y los intersticiales se anuncian en una pantalla clara antes de reproducirse. Nunca empiezan sin ese aviso.
 
 Como el juego es para todas las edades, **cada solicitud de anuncio se marca como dirigida a niños** y se limita a contenido apto para todo público (**G**). Por eso los anuncios **no son personalizados** y no se usan para publicidad basada en intereses ni remarketing.
 
@@ -41,7 +41,7 @@ Para que puedas continuar tu partida, el juego guarda localmente, y solo en tu d
 Esta información nunca sale del dispositivo. Puedes borrar tu progreso con **Reiniciar progreso** en Ajustes, y todos los datos del juego desinstalándolo o borrando sus datos desde la configuración del sistema.
 
 ### Permisos
-- **Internet y estado de la red:** para cargar los videos opcionales y comprobar la fecha del premio diario. Sin conexión el juego funciona entero, pero sin videos ni premio diario.
+- **Internet y estado de la red:** para cargar anuncios, comprobar la fecha del premio diario y comprobar si hay una actualización. Sin conexión el juego funciona entero, pero sin anuncios, premio diario ni aviso de actualización.
 - **Identificador de publicidad:** el juego no lo usa. Quitamos el permiso del identificador de publicidad y los de las API de publicidad de Android (Privacy Sandbox) que agrega el SDK de anuncios.
 
 El juego no solicita acceso a ubicación, cámara, micrófono, contactos ni archivos.
@@ -56,15 +56,15 @@ Si esta política cambia, publicaremos la nueva versión en esta misma direcció
 
 ## English
 
-**Chain Ark FALT** is a puzzle game for all ages. It can be played offline; it only uses the internet to show optional rewarded videos and to check the date for the daily reward.
+**Chain Ark FALT** is a puzzle game for all ages. It can be played offline; it only uses the internet to show ads (optional rewarded videos and interstitials between levels), to check the date for the daily reward, and, when online, to check whether a newer app version is available.
 
 ### Data we collect
 We do not collect, sell or share any personal data. The game requires no account or sign-up and has no analytics of its own. It does not ask for your name, email, location, contacts, photos, camera or microphone.
 
-To give the daily reward, when you finish a level the game asks a Google server (`www.google.com`) for the current date. That request sends nothing about you or your progress.
+To give the daily reward, when you finish a level the game asks a Google server (`www.google.com`) for the current date. That request sends nothing about you or your progress. When online, the game may also fetch a public version file to suggest an update; it does not send your progress.
 
 ### Ads (Google AdMob)
-The game shows **optional rewarded videos** from Google AdMob: they only play when you choose to watch one (to keep playing with extra moves after losing, or to start a run with an extra power). Ads are never shown unless you ask for them.
+The game shows ads from Google AdMob: **optional rewarded videos** (when you choose to watch one to keep playing with extra moves after losing, to earn a new zone's power, or an extra power) and a **short interstitial after every 7 completed levels**. Every offer is labeled **Ad** and shown apart from the game; rewarded offers can be skipped, and interstitials are announced on a clear screen before they play. Ads never start without that notice.
 
 Because the game is for all ages, **every ad request is marked for child-directed treatment** and limited to content rated **G**. Ads are therefore **not personalized** and are not used for interest-based advertising or remarketing.
 
@@ -89,7 +89,7 @@ So you can continue playing, the game stores locally, and only on your device:
 This information never leaves your device. You can delete your progress with **Reset progress** in Settings, and all the game's data by uninstalling it or clearing its data in the system settings.
 
 ### Permissions
-- **Internet and network state:** to load the optional videos and check the date for the daily reward. Offline, the whole game works, just without videos or the daily reward.
+- **Internet and network state:** to load ads, check the date for the daily reward, and check for an app update. Offline, the whole game works, just without ads, the daily reward or the update prompt.
 - **Advertising ID:** the game does not use it. We remove the advertising ID permission and the Android advertising API permissions (Privacy Sandbox) that the ads SDK adds.
 
 The game does not request access to location, camera, microphone, contacts or files.
