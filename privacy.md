@@ -1,6 +1,6 @@
 # HalloweenDoor FALT — Política de privacidad / Privacy Policy
 
-Última actualización / Last updated: 8 de octubre de 2026 / October 8, 2026
+Última actualización / Last updated: 30 de noviembre de 2026 / November 30, 2026
 
 Contacto / Contact: fabian.fec@gmail.com
 
@@ -8,13 +8,13 @@ Contacto / Contact: fabian.fec@gmail.com
 
 ## Español
 
-**HalloweenDoor FALT** es un juego para dispositivos móviles. Se puede jugar sin conexión; solo usa internet para mostrar videos opcionales con premio.
+**HalloweenDoor FALT** es un juego para dispositivos móviles. Se puede jugar sin conexión; solo usa internet para mostrar anuncios.
 
 ### Datos que recopilamos
 Nosotros no recopilamos, vendemos ni compartimos datos personales. El juego no requiere cuentas ni registro y no incluye analíticas propias.
 
 ### Anuncios (Google AdMob)
-El juego muestra **videos opcionales con premio** de Google AdMob: solo se reproducen cuando eliges ver uno (por ejemplo, para usar la Ayuda o el último reintento). Para mostrarlos, el SDK de Google Mobile Ads puede recopilar y procesar:
+El juego muestra anuncios de Google AdMob: un banner en Inicio, en la Galería y durante la partida; videos intersticiales tras los niveles 3, 6 y 9 y al pasar al siguiente bucle; y **videos opcionales con premio** cuando eliges verlos (Ayuda o un reintento de pago). Para mostrarlos, el SDK de Google Mobile Ads puede recopilar y procesar:
 - dirección IP y ubicación aproximada derivada de ella;
 - identificador de publicidad del dispositivo (Android Advertising ID / IDFA en iOS, si lo permites);
 - interacción con los anuncios (vistas, toques, finalización del video);
@@ -34,7 +34,7 @@ Para que puedas continuar tu partida, el juego guarda localmente, y solo en tu d
 Esta información nunca sale del dispositivo y se elimina al desinstalar el juego o al borrar sus datos desde la configuración del sistema.
 
 ### Permisos
-- **Internet:** para cargar los videos opcionales. Sin conexión el juego funciona entero, pero sin videos.
+- **Internet:** para cargar los anuncios. Sin conexión el juego funciona entero, pero sin anuncios.
 - **Identificador de publicidad:** lo usa el SDK de anuncios según tu consentimiento.
 - **Vibración:** se usa durante los sustos. Puedes desactivarla en Configuración.
 
@@ -50,13 +50,13 @@ Si esta política cambia, publicaremos la nueva versión en esta misma direcció
 
 ## English
 
-**HalloweenDoor FALT** is a mobile game. It can be played offline; it only uses the internet to show optional rewarded videos.
+**HalloweenDoor FALT** is a mobile game. It can be played offline; it only uses the internet to show ads.
 
 ### Data we collect
 We do not collect, sell or share any personal data. The game requires no account or sign-up and has no analytics of its own.
 
 ### Ads (Google AdMob)
-The game shows **optional rewarded videos** from Google AdMob: they only play when you choose to watch one (for example, to use Help or the last retry). To show them, the Google Mobile Ads SDK may collect and process:
+The game shows Google AdMob ads: a banner on Home, in the Gallery and during play; interstitial videos after levels 3, 6 and 9 and before the next loop; and **optional rewarded videos** when you choose to watch one (Help or a paid retry). To show them, the Google Mobile Ads SDK may collect and process:
 - IP address and the approximate location derived from it;
 - the device advertising ID (Android Advertising ID / IDFA on iOS, if you allow it);
 - ad interactions (views, taps, video completion);
@@ -76,7 +76,7 @@ So you can continue playing, the game stores locally, and only on your device:
 This information never leaves your device and is deleted when you uninstall the game or clear its data in the system settings.
 
 ### Permissions
-- **Internet:** to load the optional videos. Offline, the whole game works, just without videos.
+- **Internet:** to load ads. Offline, the whole game works, just without ads.
 - **Advertising ID:** used by the ads SDK according to your consent.
 - **Vibration:** used during jumpscares. You can turn it off in Settings.
 
