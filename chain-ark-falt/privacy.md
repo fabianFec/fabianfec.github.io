@@ -16,7 +16,7 @@ Nosotros no recopilamos, vendemos ni compartimos datos personales. El juego no r
 Para dar el premio diario, al terminar un nivel el juego consulta la fecha actual a un servidor de Google (`www.google.com`). Esa consulta no envía nada sobre ti ni sobre tu progreso. Si hay internet, el juego también puede consultar un archivo público de versión para sugerirte actualizar; no envía tu progreso.
 
 ### Anuncios (Google AdMob)
-El juego muestra anuncios de Google AdMob: **videos opcionales con premio** (cuando eliges ver uno para seguir jugando con movimientos extra al perder, ganar el poder de una zona nueva o un poder extra) y un **intersticial breve cada 7 niveles completados**. Cada oferta lleva la etiqueta **Anuncio** y se muestra aparte del juego; las ofertas con premio se pueden omitir, y los intersticiales se anuncian en una pantalla clara antes de reproducirse. Nunca empiezan sin ese aviso.
+El juego muestra anuncios de Google AdMob: **videos opcionales con premio** (cuando eliges ver uno para seguir jugando con movimientos extra al perder, ganar el poder de una zona nueva o un poder extra) y un **intersticial breve cada 5 niveles completados, hasta el nivel 30**. Cada oferta lleva la etiqueta **Anuncio** y se muestra aparte del juego; las ofertas con premio se pueden omitir, y los intersticiales se anuncian en una pantalla clara antes de reproducirse. Nunca empiezan sin ese aviso.
 
 Como el juego es para todas las edades, **cada solicitud de anuncio se marca como dirigida a niños** y se limita a contenido apto para todo público (**G**). Por eso los anuncios **no son personalizados** y no se usan para publicidad basada en intereses ni remarketing.
 
@@ -64,7 +64,7 @@ We do not collect, sell or share any personal data. The game requires no account
 To give the daily reward, when you finish a level the game asks a Google server (`www.google.com`) for the current date. That request sends nothing about you or your progress. When online, the game may also fetch a public version file to suggest an update; it does not send your progress.
 
 ### Ads (Google AdMob)
-The game shows ads from Google AdMob: **optional rewarded videos** (when you choose to watch one to keep playing with extra moves after losing, to earn a new zone's power, or an extra power) and a **short interstitial after every 7 completed levels**. Every offer is labeled **Ad** and shown apart from the game; rewarded offers can be skipped, and interstitials are announced on a clear screen before they play. Ads never start without that notice.
+The game shows ads from Google AdMob: **optional rewarded videos** (when you choose to watch one to keep playing with extra moves after losing, to earn a new zone's power, or an extra power) and a **short interstitial after every 5 completed levels, through level 30**. Every offer is labeled **Ad** and shown apart from the game; rewarded offers can be skipped, and interstitials are announced on a clear screen before they play. Ads never start without that notice.
 
 Because the game is for all ages, **every ad request is marked for child-directed treatment** and limited to content rated **G**. Ads are therefore **not personalized** and are not used for interest-based advertising or remarketing.
 
