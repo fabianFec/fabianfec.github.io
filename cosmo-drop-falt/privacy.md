@@ -1,6 +1,6 @@
 # Cosmo Drop FALT — Política de privacidad / Privacy Policy
 
-**Última actualización / Last updated** · 27 de noviembre de 2026 / November 27, 2026
+**Última actualización / Last updated** · 20 de diciembre de 2026 / December 20, 2026
 
 **Contacto / Contact** · [fabian.fec@gmail.com](mailto:fabian.fec@gmail.com)
 
@@ -14,7 +14,7 @@ Puedes jugar sin cuenta. El juego no crea perfiles en la nube ni publica puntuac
 
 ### Anuncios y servicios de terceros
 
-En Android, Google AdMob puede mostrar anuncios recompensados para activar poderes o recuperar una vida en Arcade y Music. Puede mostrar anuncios intersticiales al avanzar a otro recipiente en Campaña o al completar cada dos rondas en Arcade y Music. El juego solicita contenido publicitario con clasificación G. La versión web no muestra anuncios de AdMob.
+En Android, Google AdMob puede mostrar anuncios recompensados para activar poderes después del primer uso gratis, continuar una partida de Campaña o Práctica una vez al perder, o recuperar una vida en Arcade y Music. Puede mostrar anuncios intersticiales al avanzar a otro recipiente en Campaña, cada dos minutos de juego en Campaña y Práctica, al reiniciar o volver al menú después de perder, y al completar cada dos rondas en Arcade y Music. El juego solicita contenido publicitario con clasificación G. La versión web no muestra anuncios de AdMob.
 
 El SDK de Google Mobile Ads puede procesar la dirección IP, identificadores del dispositivo o de la cuenta, incluido el identificador publicitario de Android cuando está disponible, interacciones y datos de diagnóstico. Google utiliza esos datos para prestar y medir sus servicios publicitarios y prevenir fraudes. [Datos del SDK de Google Mobile Ads](https://developers.google.com/admob/android/privacy/play-data-disclosure) · [Cómo usa Google la información](https://policies.google.com/technologies/partner-sites).
 
@@ -38,7 +38,7 @@ You can play without an account. The game does not create cloud profiles or publ
 
 ### Ads and third-party services
 
-On Android, Google AdMob may show rewarded ads to activate powers or recover one life in Arcade and Music. It may show interstitial ads when moving to another vessel in Campaign or after every two completed rounds in Arcade and Music. The game requests G-rated ad content. The web version does not show AdMob ads.
+On Android, Google AdMob may show rewarded ads to activate powers after the first free use, continue a Campaign or Practice run once after a loss, or recover one life in Arcade and Music. It may show interstitial ads when Campaign advances to another vessel, every two minutes of Campaign and Practice play, after a loss when restarting or returning to the menu, and after every two completed rounds in Arcade and Music. The game requests G-rated ad content. The web version does not show AdMob ads.
 
 The Google Mobile Ads SDK may process your IP address, device or account identifiers, including the Android advertising ID when available, interactions, and diagnostic data. Google uses this data to provide and measure its advertising services and prevent fraud. [Google Mobile Ads SDK data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure) · [How Google uses information](https://policies.google.com/technologies/partner-sites).
 
