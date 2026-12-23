@@ -1,6 +1,6 @@
 # Chain Ark FALT — Política de privacidad / Privacy Policy
 
-Última actualización / Last updated: 20 de diciembre de 2026 / December 20, 2026
+Última actualización / Last updated: 22 de diciembre de 2026 / December 22, 2026
 
 Contacto / Contact: fabian.fec@gmail.com
 
@@ -34,7 +34,8 @@ En el Espacio Económico Europeo, el Reino Unido, Suiza y algunos estados de EE.
 ### Datos guardados en el dispositivo
 Para que puedas continuar tu partida, el juego guarda localmente, y solo en tu dispositivo:
 - tu progreso: nivel actual, partida guardada y poderes;
-- tu récord y tu mejor nivel;
+- tu récord, tu mejor nivel y tus victorias;
+- el acceso al desafío extra y su progreso;
 - tu racha de días jugados y los premios por anuncio usados hoy;
 - tus preferencias: idioma, sonido, música y vibración, y los tutoriales ya vistos.
 
@@ -82,7 +83,8 @@ In the European Economic Area, the United Kingdom, Switzerland and some US state
 ### Data stored on your device
 So you can continue playing, the game stores locally, and only on your device:
 - your progress: current level, saved run and powers;
-- your best score and best level;
+- your best score, best level and victories;
+- extra-challenge access and extra-challenge progress;
 - your streak of days played and the ad rewards used today;
 - your preferences: language, sound, music and vibration, and the tutorials already seen.
 
