@@ -14,8 +14,9 @@ Contacto / Contact: fabian.fec@gmail.com
 El juego no incluye analíticas propias y no pide tu nombre real, correo, ubicación, contactos, fotos, cámara ni micrófono. No necesitas correo ni contraseña.
 
 Si abres el **Ranking**, el juego crea una cuenta anónima de Firebase Authentication y guarda en Google Cloud Firestore:
-- un apodo público (puedes cambiarlo; no uses tu nombre real);
+- un apodo público asignado por el juego (no se puede editar);
 - tu récord;
+- tu mejor nivel alcanzado;
 - tus victorias acumuladas del viaje.
 
 Esos datos los pueden ver otros jugadores autenticados en el top 10. Firebase también trata identificadores técnicos de la cuenta anónima y datos de conexión necesarios para el servicio. Más información: [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy).
@@ -71,8 +72,9 @@ Si esta política cambia, publicaremos la nueva versión en esta misma direcció
 The game has no analytics of its own and does not ask for your real name, email, location, contacts, photos, camera or microphone. You do not need an email or a password.
 
 If you open **Ranking**, the game creates an anonymous Firebase Authentication account and stores in Google Cloud Firestore:
-- a public nickname (you can change it; do not use your real name);
+- a public nickname assigned by the game (it cannot be edited);
 - your best score;
+- your best level reached;
 - your lifetime journey victories.
 
 Other signed-in players can see those values in the top 10. Firebase also processes technical identifiers for the anonymous account and connection data needed to run the service. Learn more: [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy).
